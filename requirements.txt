@@ -1,0 +1,5 @@
+pyspark==3.5.1
+flask==3.0.3
+requests
+python-dotenv
+numpy<2

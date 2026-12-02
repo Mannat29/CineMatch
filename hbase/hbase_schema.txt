@@ -1,0 +1,6 @@
+# Reference HBase design: row key = title key (e.g. movie-603), fast single-title lookup
+create 'cinematch', 'info', 'recs'
+put 'cinematch', 'movie-603', 'info:title', 'The Matrix'
+put 'cinematch', 'movie-603', 'info:platforms', 'Netflix,Amazon Prime Video'
+put 'cinematch', 'movie-603', 'recs:list', 'movie-604,movie-605'
+get 'cinematch', 'movie-603'
